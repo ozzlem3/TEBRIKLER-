@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ozzlem3 Date Application Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="background"></div>
+
+    <main class="container">
+        <div class="card">
+
+            <h1>🎀 Ozzlem3 Date Application Portal 🎀</h1>
+
+            <p class="subtitle">
+                Before sending a message, please complete the official application process.
+            </p>
+
+            <div class="rules">
+                <h3>📋 Application Rules</h3>
+
+                <ul>
+                    <li>"Naber?" messages may increase review time.</li>
+                    <li>Ghosting history should be declared honestly.</li>
+                    <li>French fries sharing is highly recommended. 🍟</li>
+                    <li>Submitting an application does not guarantee approval.</li>
+                    <li>The management reserves the right to be unpredictable. 💅</li>
+                </ul>
+            </div>
+
+            <label class="checkbox">
+                <input type="checkbox" id="agree">
+                I have read and accepted the rules.
+            </label>
+
+            <button id="startBtn" disabled>
+                💖 Start Application
+            </button>
+
+        </div>
+    </main>
+
+    <script>
+        const agree = document.getElementById("agree");
+        const startBtn = document.getElementById("startBtn");
+
+        agree.addEventListener("change", () => {
+            startBtn.disabled = !agree.checked;
+        });
+
+        startBtn.addEventListener("click", () => {
+            alert("Application form coming next ✨");
+        });
+    </script>
+
+</body>
+  </html>

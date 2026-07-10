@@ -36,3 +36,39 @@ body{
     max-width:650px;
     background:rgba(255,255,255,.75);
     backdrop-filter:
+.application-form{
+    margin-top:30px;
+    text-align:left;
+    background:#fff7fc;
+    padding:25px;
+    border-radius:20px;
+}
+
+.application-form h2{
+    text-align:center;
+    color:#ff4fa0;
+    margin-bottom:20px;
+}
+
+.application-form label{
+    display:block;
+    margin-top:15px;
+    color:#555;
+    font-weight:bold;
+}
+
+.application-form input,
+.application-form textarea,
+.application-form select{
+    width:100%;
+    margin-top:8px;
+    padding:12px;
+    border-radius:12px;
+    border:1px solid #ffd0e6;
+    font-size:15px;
+}
+
+.application-form textarea{
+    min-height:90px;
+    resize:none;
+    }
